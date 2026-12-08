@@ -16,14 +16,14 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 328kb of code in 67 edited files across 20 commits</small>
+                <small>estimation from 334kb of code in 72 edited files across 22 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="413.8914491948917" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="413.8914491948917" y="0" width="46.10855080510827" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="415.8134182923504" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="415.8134182923504" y="0" width="44.18658170764964" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -35,9 +35,9 @@
                                 Python
                             </div>
                             <small>
-                                <div>4.08k lines</div>
-                                <div>129 kB</div>
-                                <div>89.98%</div>
+                                <div>4.26k lines</div>
+                                <div>135 kB</div>
+                                <div>90.39%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -50,7 +50,7 @@
                             <small>
                                 <div>379 lines</div>
                                 <div>14.4 kB</div>
-                                <div>10.02%</div>
+                                <div>9.61%</div>
                             </small>
                         </div>
                     </section>
